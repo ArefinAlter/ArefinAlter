@@ -167,7 +167,45 @@ Tools I reach for regularly, grouped by domain. Click an icon to open its docs.
 </details>
 
 <details open>
-<summary><b>DevOps & Cloud</b></summary>
+<summary><b>Data Engineering</b></summary>
+<br>
+<table>
+  <tr>
+    <td align="center" width="88"><a href="https://cloud.google.com/bigquery" title="BigQuery"><img src="tech-logos/bigquery.svg" width="40" height="40" alt="BigQuery"/></a><br><sub><b>BigQuery</b></sub></td>
+    <td align="center" width="88"><a href="https://www.getdbt.com/" title="dbt"><img src="tech-logos/dbt.svg" width="40" height="40" alt="dbt"/></a><br><sub><b>dbt</b></sub></td>
+    <td align="center" width="88"><a href="https://www.snowflake.com/" title="Snowflake"><img src="tech-logos/snowflake.svg" width="40" height="40" alt="Snowflake"/></a><br><sub><b>Snowflake</b></sub></td>
+    <td align="center" width="88"><a href="https://www.databricks.com/" title="Databricks"><img src="tech-logos/databricks.svg" width="40" height="40" alt="Databricks"/></a><br><sub><b>Databricks</b></sub></td>
+    <td align="center" width="88"><a href="https://duckdb.org/" title="DuckDB"><img src="tech-logos/icons/duckdb/duckdb-original.svg" width="40" height="40" alt="DuckDB"/></a><br><sub><b>DuckDB</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="88"><a href="https://airflow.apache.org/" title="Airflow"><img src="tech-logos/icons/apacheairflow/apacheairflow-original.svg" width="40" height="40" alt="Airflow"/></a><br><sub><b>Airflow</b></sub></td>
+    <td align="center" width="88"><a href="https://spark.apache.org/" title="Spark"><img src="tech-logos/icons/apachespark/apachespark-original.svg" width="40" height="40" alt="Spark"/></a><br><sub><b>Spark</b></sub></td>
+    <td align="center" width="88"><a href="https://kafka.apache.org/" title="Kafka"><img src="tech-logos/icons/apachekafka/apachekafka-original.svg" width="40" height="40" alt="Kafka"/></a><br><sub><b>Kafka</b></sub></td>
+    <td align="center" width="88"><a href="https://pola.rs/" title="Polars"><img src="tech-logos/polars.svg" width="40" height="40" alt="Polars"/></a><br><sub><b>Polars</b></sub></td>
+    <td align="center" width="88"><a href="https://airbyte.com/" title="Airbyte"><img src="tech-logos/airbyte.svg" width="40" height="40" alt="Airbyte"/></a><br><sub><b>Airbyte</b></sub></td>
+  </tr>
+</table>
+</details>
+
+<details open>
+<summary><b>Cloud</b></summary>
+<br>
+<table>
+  <tr>
+    <td align="center" width="88"><a href="https://cloud.google.com/" title="Google Cloud"><img src="tech-logos/icons/googlecloud/googlecloud-original.svg" width="40" height="40" alt="Google Cloud"/></a><br><sub><b>Google Cloud</b></sub></td>
+    <td align="center" width="88"><a href="https://aws.amazon.com/" title="AWS"><img src="tech-logos/aws.svg" width="40" height="40" alt="AWS"/></a><br><sub><b>AWS</b></sub></td>
+    <td align="center" width="88"><a href="https://azure.microsoft.com/" title="Azure"><img src="tech-logos/icons/azure/azure-original.svg" width="40" height="40" alt="Azure"/></a><br><sub><b>Azure</b></sub></td>
+    <td align="center" width="88"><a href="https://firebase.google.com/" title="Firebase"><img src="tech-logos/icons/firebase/firebase-original.svg" width="40" height="40" alt="Firebase"/></a><br><sub><b>Firebase</b></sub></td>
+    <td align="center" width="88"><a href="https://www.cloudflare.com/" title="Cloudflare"><img src="tech-logos/icons/cloudflare/cloudflare-original.svg" width="40" height="40" alt="Cloudflare"/></a><br><sub><b>Cloudflare</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="88"><a href="https://www.digitalocean.com/" title="DigitalOcean"><img src="tech-logos/icons/digitalocean/digitalocean-original.svg" width="40" height="40" alt="DigitalOcean"/></a><br><sub><b>DigitalOcean</b></sub></td>
+  </tr>
+</table>
+</details>
+
+<details open>
+<summary><b>DevOps</b></summary>
 <br>
 <table>
   <tr>
@@ -178,24 +216,18 @@ Tools I reach for regularly, grouped by domain. Click an icon to open its docs.
     <td align="center" width="88"><a href="https://www.ansible.com/" title="Ansible"><img src="tech-logos/icons/ansible/ansible-original.svg" width="40" height="40" alt="Ansible"/></a><br><sub><b>Ansible</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="88"><a href="https://cloud.google.com/" title="Google Cloud"><img src="tech-logos/icons/googlecloud/googlecloud-original.svg" width="40" height="40" alt="Google Cloud"/></a><br><sub><b>Google Cloud</b></sub></td>
-    <td align="center" width="88"><a href="https://aws.amazon.com/" title="AWS"><img src="tech-logos/aws.svg" width="40" height="40" alt="AWS"/></a><br><sub><b>AWS</b></sub></td>
-    <td align="center" width="88"><a href="https://azure.microsoft.com/" title="Azure"><img src="tech-logos/icons/azure/azure-original.svg" width="40" height="40" alt="Azure"/></a><br><sub><b>Azure</b></sub></td>
     <td align="center" width="88"><a href="https://grafana.com/" title="Grafana"><img src="tech-logos/icons/grafana/grafana-original.svg" width="40" height="40" alt="Grafana"/></a><br><sub><b>Grafana</b></sub></td>
   </tr>
 </table>
 </details>
 
 <details open>
-<summary><b>MLOps & DataOps</b></summary>
+<summary><b>MLOps</b></summary>
 <br>
 <table>
   <tr>
     <td align="center" width="88"><a href="https://mlflow.org/" title="MLflow"><img src="tech-logos/ml-flow.svg" width="40" height="40" alt="MLflow"/></a><br><sub><b>MLflow</b></sub></td>
     <td align="center" width="88"><a href="https://wandb.ai/" title="Weights & Biases"><img src="tech-logos/weights_and_biases.svg" width="40" height="40" alt="Weights & Biases"/></a><br><sub><b>W&amp;B</b></sub></td>
-    <td align="center" width="88"><a href="https://airflow.apache.org/" title="Airflow"><img src="tech-logos/icons/apacheairflow/apacheairflow-original.svg" width="40" height="40" alt="Airflow"/></a><br><sub><b>Airflow</b></sub></td>
-    <td align="center" width="88"><a href="https://spark.apache.org/" title="Spark"><img src="tech-logos/icons/apachespark/apachespark-original.svg" width="40" height="40" alt="Spark"/></a><br><sub><b>Spark</b></sub></td>
-    <td align="center" width="88"><a href="https://kafka.apache.org/" title="Kafka"><img src="tech-logos/icons/apachekafka/apachekafka-original.svg" width="40" height="40" alt="Kafka"/></a><br><sub><b>Kafka</b></sub></td>
   </tr>
 </table>
 </details>

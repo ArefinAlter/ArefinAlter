@@ -28,7 +28,9 @@ Paths are relative to the repo root (works on `github.com/ArefinAlter` profile R
 | Source | Used for |
 |--------|----------|
 | [Devicon](https://github.com/devicons/devicon) | Most `tech-logos/icons/*/*-original.svg` files |
-| Official / project sites | `SCIPY.svg`, `langchain.svg`, `ml-flow.svg`, research tools, etc. |
+| Official / project sites | `SCIPY.svg`, `langchain.svg`, `ml-flow.svg`, `dbt.svg` (docs.getdbt.com), research tools, etc. |
+| [VectorLogoZone](https://www.vectorlogo.zone/) | `bigquery.svg`, `snowflake.svg`, `databricks.svg` |
+| [Simple Icons](https://simpleicons.org/) | `polars.svg`, `airbyte.svg` (brand fill added to each `<path>`) |
 
 ## GitHub dark mode
 
@@ -39,6 +41,7 @@ Monochrome black SVGs are hard to read on GitHub’s dark background when loaded
 | Rust | `icons/rust/rust-original.svg` | `#F46624` |
 | LaTeX | `icons/latex/latex-original.svg` | `#008080` |
 | Kafka | `icons/apachekafka/apachekafka-original.svg` | `#00B4D8` |
+| AWS | `aws.svg` | `#252F3E` text, switched to `#FFFFFF` by an in-SVG `prefers-color-scheme: dark` style |
 
 For light/dark theme swapping, GitHub supports `<picture>` with `prefers-color-scheme` ([GitHub docs](https://github.blog/developer-skills/github/how-to-make-your-images-in-markdown-on-github-adjust-for-dark-mode-and-light-mode/)).
 
@@ -97,11 +100,21 @@ For light/dark theme swapping, GitHub supports `<picture>` with `prefers-color-s
 | AWS | `tech-logos/aws.svg` |
 | Azure | `tech-logos/icons/azure/azure-original.svg` |
 | Grafana | `tech-logos/icons/grafana/grafana-original.svg` |
+| Firebase | `tech-logos/icons/firebase/firebase-original.svg` |
+| Cloudflare | `tech-logos/icons/cloudflare/cloudflare-original.svg` |
+| DigitalOcean | `tech-logos/icons/digitalocean/digitalocean-original.svg` |
 | MLflow | `tech-logos/ml-flow.svg` |
 | W&B | `tech-logos/weights_and_biases.svg` |
+| BigQuery | `tech-logos/bigquery.svg` |
+| dbt | `tech-logos/dbt.svg` |
+| Snowflake | `tech-logos/snowflake.svg` |
+| Databricks | `tech-logos/databricks.svg` |
+| DuckDB | `tech-logos/icons/duckdb/duckdb-original.svg` |
 | Airflow | `tech-logos/icons/apacheairflow/apacheairflow-original.svg` |
 | Spark | `tech-logos/icons/apachespark/apachespark-original.svg` |
 | Kafka | `tech-logos/icons/apachekafka/apachekafka-original.svg` |
+| Polars | `tech-logos/polars.svg` |
+| Airbyte | `tech-logos/airbyte.svg` |
 | MySQL | `tech-logos/icons/mysql/mysql-original.svg` |
 | PostgreSQL | `tech-logos/icons/postgresql/postgresql-original.svg` |
 | MongoDB | `tech-logos/icons/mongodb/mongodb-original.svg` |
