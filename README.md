@@ -181,8 +181,6 @@ Tools I reach for regularly, grouped by domain. Click an icon to open its docs.
     <td align="center" width="88"><a href="https://airflow.apache.org/" title="Airflow"><img src="tech-logos/icons/apacheairflow/apacheairflow-original.svg" width="40" height="40" alt="Airflow"/></a><br><sub><b>Airflow</b></sub></td>
     <td align="center" width="88"><a href="https://spark.apache.org/" title="Spark"><img src="tech-logos/icons/apachespark/apachespark-original.svg" width="40" height="40" alt="Spark"/></a><br><sub><b>Spark</b></sub></td>
     <td align="center" width="88"><a href="https://kafka.apache.org/" title="Kafka"><img src="tech-logos/icons/apachekafka/apachekafka-original.svg" width="40" height="40" alt="Kafka"/></a><br><sub><b>Kafka</b></sub></td>
-    <td align="center" width="88"><a href="https://pola.rs/" title="Polars"><img src="tech-logos/polars.svg" width="40" height="40" alt="Polars"/></a><br><sub><b>Polars</b></sub></td>
-    <td align="center" width="88"><a href="https://airbyte.com/" title="Airbyte"><img src="tech-logos/airbyte.svg" width="40" height="40" alt="Airbyte"/></a><br><sub><b>Airbyte</b></sub></td>
   </tr>
 </table>
 </details>

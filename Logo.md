@@ -113,8 +113,6 @@ For light/dark theme swapping, GitHub supports `<picture>` with `prefers-color-s
 | Airflow | `tech-logos/icons/apacheairflow/apacheairflow-original.svg` |
 | Spark | `tech-logos/icons/apachespark/apachespark-original.svg` |
 | Kafka | `tech-logos/icons/apachekafka/apachekafka-original.svg` |
-| Polars | `tech-logos/polars.svg` |
-| Airbyte | `tech-logos/airbyte.svg` |
 | MySQL | `tech-logos/icons/mysql/mysql-original.svg` |
 | PostgreSQL | `tech-logos/icons/postgresql/postgresql-original.svg` |
 | MongoDB | `tech-logos/icons/mongodb/mongodb-original.svg` |
